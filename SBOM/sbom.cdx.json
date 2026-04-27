@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/containers/fuse-overlayfs"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "fuse-overlayfs",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fuse-overlayfs"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f0f037601ea4975f315327a74ebdc85715ecf1924e60ceb6dd7b675d28f14b76"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0643b0fc4061e7998ad673923a981d7b515f932cbc3a1550908f674238b9e0b9"
+        }
+      ],
+      "purl": "pkg:rpm/fuse-overlayfs@1.15-1",
+      "type": "library",
+      "version": "1.15-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e4fbbdacbeffb560715e6c74c128aee07a7053a1fec78dc904bcc0a88e2efd67"
+        }
+      ],
+      "name": "fuse-overlayfs-1.15.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "fuse-overlayfs-1.15.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "fuse-overlayfs-1.15.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/containers/fuse-overlayfs"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-3.0-or-later"
+          }
+        }
+      ],
+      "name": "fuse-overlayfs",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "fuse-overlayfs"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.15-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "f0f037601ea4975f315327a74ebdc85715ecf1924e60ceb6dd7b675d28f14b76"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "0643b0fc4061e7998ad673923a981d7b515f932cbc3a1550908f674238b9e0b9"
+        }
+      ],
+      "purl": "pkg:rpm/fuse-overlayfs@1.15-1",
+      "type": "library",
+      "version": "1.15-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

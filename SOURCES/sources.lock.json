@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "fuse-overlayfs-1.15.tar.gz",
+      "gost12": "0ee7c9fb00ecb2497e25d7604223272e85573116349dbe2a91ecb3a94955da9b",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "fuse-overlayfs-1.15.tar.gz",
+      "remote_url": null,
+      "sha256": "e4fbbdacbeffb560715e6c74c128aee07a7053a1fec78dc904bcc0a88e2efd67",
+      "size": 117336,
+      "token": "fuse-overlayfs-1.15.tar.gz",
+      "wanted": "fuse-overlayfs-1.15.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "fuse-overlayfs",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "1.15-1",
+    "name": "fuse-overlayfs",
+    "release": "1",
+    "version": "1.15"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "fuse-overlayfs.spec",
+    "gost12": "e37995526f0159d9066ef38e75c6cdbfe36aeeb7d7c92b10dc96779a974a6136",
+    "preprocessed_sha256": "e9bdf1de80b4edc9607782de3bdaeb60ebd3cfbcd3a0485f9d4a006470ae8b2e",
+    "sha256": "f0f037601ea4975f315327a74ebdc85715ecf1924e60ceb6dd7b675d28f14b76"
+  }
+}

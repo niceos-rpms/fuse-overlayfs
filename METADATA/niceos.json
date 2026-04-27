@@ -1,0 +1,109 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:containers:fuse-overlayfs:*:*:*:*:*:*:*:*",
+      "reason": "github containers/fuse-overlayfs"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:fuse-overlayfs:fuse-overlayfs:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "fuse-devel",
+      "make",
+      "systemd-rpm-macros"
+    ],
+    "Requires": [
+      "fuse",
+      "kmod"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/fuse-overlayfs@1.15-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "0643b0fc4061e7998ad673923a981d7b515f932cbc3a1550908f674238b9e0b9",
+  "metadata_format": 2,
+  "package_dir": "fuse-overlayfs",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/fuse-overlayfs.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "fuse-overlayfs-1.15.tar.gz",
+        "gost12": "0ee7c9fb00ecb2497e25d7604223272e85573116349dbe2a91ecb3a94955da9b",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "fuse-overlayfs-1.15.tar.gz",
+        "remote_url": null,
+        "sha256": "e4fbbdacbeffb560715e6c74c128aee07a7053a1fec78dc904bcc0a88e2efd67",
+        "size": 117336,
+        "token": "fuse-overlayfs-1.15.tar.gz",
+        "wanted": "fuse-overlayfs-1.15.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.15-1",
+    "gost12": "e37995526f0159d9066ef38e75c6cdbfe36aeeb7d7c92b10dc96779a974a6136",
+    "license": "GPL-3.0-or-later",
+    "name_tag": "fuse-overlayfs",
+    "preprocessed_sha256": "e9bdf1de80b4edc9607782de3bdaeb60ebd3cfbcd3a0485f9d4a006470ae8b2e",
+    "release": "1",
+    "sha256": "f0f037601ea4975f315327a74ebdc85715ecf1924e60ceb6dd7b675d28f14b76",
+    "summary": "A FUSE implementation of overlayfs",
+    "url": "https://github.com/containers/fuse-overlayfs",
+    "version": "1.15"
+  },
+  "upstream_hints": {
+    "github": [
+      "containers/fuse-overlayfs"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}
